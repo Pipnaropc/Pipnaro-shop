@@ -5,11 +5,11 @@
 </div>
 <br>
 
-<p align="center"><img src="docs/images/logo.png" width="128" alt="Arman VPN"></p>
+<p align="center"><img src="docs/images/logo.png" width="128" alt="Pipnaro VPN"></p>
 
-<h1 align="center">Arman VPN</h1>
+<h1 align="center">PIPNARO VPN</h1>
 
-<p align="center"><b>Unofficial project.</b> Arman VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the <a href="#disclaimer">disclaimer</a>.</p>
+<p align="center"><b>Unofficial project.</b> PIPNARO VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the <a href="#disclaimer">disclaimer</a>.</p>
 
 <div align="center">
 
@@ -20,13 +20,13 @@
 
 </div>
 
-## What is Arman VPN?
+## What is PIPNARO VPN?
 
-**Arman VPN** is a free, open-source VPN that works with a Firefox Account. It carries your internet traffic through Mozilla's servers, on **Fastly**'s infrastructure, over secure **HTTP/1.1, HTTP/2, and HTTP/3** tunnels.
+**PIPNARO VPN** is a free, open-source VPN that works with a Firefox Account. It carries your internet traffic through Mozilla's servers, on **Fastly**'s infrastructure, over secure **HTTP/1.1, HTTP/2, and HTTP/3** tunnels.
 
 For **Android, Windows, macOS, and Linux**; completely free, with no ads.
 
-<p align="center"><a href="https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/screenshots/main.webp" target="_blank"><img src="docs/screenshots/main.webp" width="720" alt="Arman VPN"></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/armanlife/pipnaropc/main/docs/screenshots/main.webp" target="_blank"><img src="docs/screenshots/main.webp" width="720" alt="Pipnaro VPN"></a></p>
 
 ## 🚀 Main features
 
@@ -132,7 +132,7 @@ $ sudo arman-vpn
    4) View panel info                          arman-vpn panel-info
   ────────────────────────────────────────────────────────────────────────────
    5) Status                                   arman-vpn status
-   6) Start                                    arman-vpn start
+   6) Start                                    pipnaro-vpn start
    7) Stop                                     arman-vpn stop
    8) Restart                                  arman-vpn restart
    9) Show the log                             arman-vpn logs
